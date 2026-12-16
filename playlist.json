@@ -1,0 +1,7 @@
+{
+  "tracks": [
+    { "name": "Song One", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song1.mp3" },
+    { "name": "Song Two", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song2.mp3" },
+    { "name": "Song Three", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song3.mp3" }
+  ]
+}
