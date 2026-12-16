@@ -1,7 +1,9 @@
 {
   "tracks": [
-    { "name": "Song One", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song1.mp3" },
-    { "name": "Song Two", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song2.mp3" },
-    { "name": "Song Three", "url": "https://raw.githubusercontent.com/YOURUSER/luke-music/main/song3.mp3" }
+    { "name": "Song 1", "url": "https://audio.jukehost.co.uk/01a20c63-6c75-70b8-ba1e-2d69bcce4ef8" },
+    { "name": "Song 2", "url": "https://audio.jukehost.co.uk/01a20c87-f8f3-70e6-84af-b373bc5addf0" },
+    { "name": "Song 3", "url": "https://audio.jukehost.co.uk/01a20c85-7233-7153-b293-2ca7dc355d70" },
+    { "name": "Song 4", "url": "https://audio.jukehost.co.uk/01a20ca7-e478-7024-93a2-1f0021426b65" },
+    { "name": "Song 5", "url": "https://audio.jukehost.co.uk/01a20ca1-25b1-72f1-ba73-a8e6cbb07166" }
   ]
 }
